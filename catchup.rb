@@ -5,21 +5,21 @@
 class Catchup < Formula
   desc "Hand off coding-agent context across Claude Code, Codex, and more"
   homepage "https://catchup.pages.dev"
-  version "1.7.2"
+  version "1.7.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.2/catchup_darwin_amd64.tar.gz"
-      sha256 "de070787df9cba24982038863e5f6122de16038025747c29818f2e45c944637c"
+      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.3/catchup_darwin_amd64.tar.gz"
+      sha256 "230a8552479d9dc8a51a475e637dddae1c59dfaaf9bb6fc6a6c8dc3b03135986"
 
       define_method(:install) do
         bin.install "catchup"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.2/catchup_darwin_arm64.tar.gz"
-      sha256 "e747796bb2363e8410cc18d9090b9185863e74a61b47648d066c6da392342e33"
+      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.3/catchup_darwin_arm64.tar.gz"
+      sha256 "416f9e521d4bebe3d25130f8cec5c8628367aff587b99d5e7eeff0f347727946"
 
       define_method(:install) do
         bin.install "catchup"
@@ -29,15 +29,15 @@ class Catchup < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.2/catchup_linux_amd64.tar.gz"
-      sha256 "15417085aa568e31d722fc3270f84d5c357a8b756ea481c56bb9f44ad2d778eb"
+      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.3/catchup_linux_amd64.tar.gz"
+      sha256 "26bb9199808809124dbd5b4a68cbc681fc8854e30e016311347366a1f90fb5da"
       define_method(:install) do
         bin.install "catchup"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.2/catchup_linux_arm64.tar.gz"
-      sha256 "0b1d34eb616e38391099c221dc6ef7add0f45724abc25d0de9fc65abbda0a767"
+      url "https://github.com/wilbeibi/catchup/releases/download/v1.7.3/catchup_linux_arm64.tar.gz"
+      sha256 "ebaf206d77232e6d9a9f96c92c58b8c3cfa52c6ca2c8f3243e588752841d6119"
       define_method(:install) do
         bin.install "catchup"
       end
